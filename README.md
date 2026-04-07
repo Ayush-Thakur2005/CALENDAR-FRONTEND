@@ -80,7 +80,7 @@ npm run dev
 
 ## Design Decisions and Rationale
 
-The calendar interface was designed to go beyond basic functionality and create a more engaging and intuitive user experience.
+The calendar interface was designed to go beyond basic functionality and create a more engaging and intuitive user experience, I used lovable and my own design ideas to implement my ideas more efficiently but rather than copy pasting i used its code as boilerplate and added my coponents that can be seen in my webiste i replaces those AI generic neon designs and implemented my ideas.
 
 **Visual Theme:**
 A botanical/floral design was chosen to introduce a calm and aesthetically pleasing environment. Unlike conventional digital calendars, this approach makes the interface feel more personal and less mechanical, similar to a physical journal or wall calendar.
