@@ -4,7 +4,7 @@ A vintage-aesthetic React calendar component built for a frontend design challen
 Inspired by aged journals, botanical field guides, and hand-inked wall calendars —
 the opposite of generic UI.
 
-<img width="346" height="740" alt="Screenshot 2026-04-07 at 21 27 22" src="https://github.com/user-attachments/assets/3c56344f-f2d2-49ef-ba8b-c68c879ff26c" />
+project link :- https://serene-tulumba-98aea6.netlify.app/
 
 Video Demo Link :- https://drive.google.com/file/d/1H8A1XMMMKC_yiRN0w1qAkR3xHUw_br4W/view?usp=drive_link
 ---
@@ -72,8 +72,6 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:8080) in your browser.
-
 ---
 
 ---
@@ -124,14 +122,6 @@ Desktop View
 <img width="1452" height="831" alt="Screenshot 2026-04-07 at 21 27 58" src="https://github.com/user-attachments/assets/c432b145-8a01-44cd-b743-7e13c925791e" />
 
 <img width="1455" height="828" alt="Screenshot 2026-04-07 at 21 28 14" src="https://github.com/user-attachments/assets/ddc0d6c4-8719-4fc7-bcea-ce5a8522a9fe" />
-
----
-
-## 🏗 Built For
-
-> Frontend Design Challenge — *Wall Calendar Component*
-> Core requirements: wall calendar aesthetic, day range selector,
-> integrated notes, fully responsive layout.
 
 ---
 
