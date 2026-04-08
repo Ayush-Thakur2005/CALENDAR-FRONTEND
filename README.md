@@ -6,8 +6,7 @@ the opposite of generic UI.
 
 project link :- https://serene-tulumba-98aea6.netlify.app/
 
-Video Demo Link :- https://drive.google.com/file/d/1H8A1XMMMKC_yiRN0w1qAkR3xHUw_br4W/view?usp=drive_link
----
+Video Demo Link :- https://drive.google.com/file/d/1Dr1XY9Q8AjLtBc6lQBWde1eL3wP0sH6U/view?usp=sharing
 
 ## ✨ Features
 
@@ -83,7 +82,7 @@ npm run dev
 The calendar interface was designed to go beyond basic functionality and create a more engaging and intuitive user experience, I used lovable and my own design ideas to implement my ideas more efficiently but rather than copy pasting i used its code as boilerplate and added my coponents that can be seen in my webiste i replaces those AI generic neon designs and implemented my ideas.
 
 **Visual Theme:**
-A botanical/floral design was chosen to introduce a calm and aesthetically pleasing environment. Unlike conventional digital calendars, this approach makes the interface feel more personal and less mechanical, similar to a physical journal or wall calendar.
+A botanical/floral design was chosen to introduce a calm and aesthetically pleasing environment. Unlike conventional digital calendars, this approach makes the interface feel more personal and less mechanical, similar to a physical journal or wall calendar. Every Different months have different heroic images according to winter summer and rainy season to give a good seasonal vibe
 
 **Color and Texture:**
 Soft, paper-like textures and muted colors were used to reduce visual strain and create a warm, premium look. This aligns with the overall goal of making the interface feel natural rather than screen-heavy.
@@ -122,6 +121,10 @@ Desktop View
 <img width="1452" height="831" alt="Screenshot 2026-04-07 at 21 27 58" src="https://github.com/user-attachments/assets/c432b145-8a01-44cd-b743-7e13c925791e" />
 
 <img width="1455" height="828" alt="Screenshot 2026-04-07 at 21 28 14" src="https://github.com/user-attachments/assets/ddc0d6c4-8719-4fc7-bcea-ce5a8522a9fe" />
+
+<img width="1468" height="828" alt="Screenshot 2026-04-08 at 13 21 43" src="https://github.com/user-attachments/assets/28d5ab89-3358-41ba-acac-3d14a05145ff" />
+
+<img width="1455" height="833" alt="Screenshot 2026-04-08 at 13 22 02" src="https://github.com/user-attachments/assets/fbf7852f-6a8b-4fb7-a477-0ec4e33db251" />
 
 ---
 
